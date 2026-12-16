@@ -1,0 +1,32 @@
+# .NET build output
+**/bin/
+**/obj/
+**/out/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+
+# Test results
+**/TestResults/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
