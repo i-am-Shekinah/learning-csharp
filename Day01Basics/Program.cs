@@ -54,6 +54,30 @@ else
     Console.WriteLine("Premium benefit.");
 }
 
+int employeeLevel = 4;
+
+switch (employeeLevel)
+{
+    case 1:
+        Console.WriteLine("Intern");
+        break;
+    case 2:
+        Console.WriteLine("Junior Developer");
+        break;
+    case 3:
+        Console.WriteLine("Mid-Level Developer");
+        break;
+    case 4:
+        Console.WriteLine("Senior Developer");
+        break;
+    case 5:
+        Console.WriteLine("Engineering Manager");
+        break;
+    default:
+        Console.WriteLine("Unknown Level");
+        break;
+}
+
 // Currency formatting for Nigerian Naira
 // using System.Globalization;
 
